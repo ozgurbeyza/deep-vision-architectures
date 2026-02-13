@@ -4,11 +4,10 @@
 This project explores the architectural trade-offs between designing a Convolutional Neural Network (CNN) from scratch and leveraging Transfer Learning using state-of-the-art models (ResNet-18, MobileNetV2) for multi-class image classification tasks.
 
 ## 🚀 Key Features
-**Custom CNN Implementation:** Designed a 5-layer Convolutional Neural Network using PyTorch primitives (Conv2d, MaxPool2d, ReLU) without relying on pre-built model classes[cite: 23, 26].
-**Transfer Learning & Fine-Tuning:** Implemented transfer learning pipelines for ResNet-18 and MobileNetV2, experimenting with different freezing strategies (freezing all but FC layer vs. unfreezing specific blocks) [cite: 94-96, 111].
-**Pipeline Optimization:** Developed a robust training loop including validation monitoring, loss visualization, and dynamic hyperparameter tuning (learning rate, batch size)[cite: 65, 67].
-**Dataset:** Processed the "Vegetable Image Dataset" (15 classes, 256x256 resolution) with normalization and augmentation techniques[cite: 44, 50].
-
+**Custom CNN Implementation:** Designed a 5-layer Convolutional Neural Network using PyTorch primitives (Conv2d, MaxPool2d, ReLU) without relying on pre-built model classes.
+**Transfer Learning & Fine-Tuning:** Implemented transfer learning pipelines for ResNet-18 and MobileNetV2, experimenting with different freezing strategies (freezing all but FC layer vs. unfreezing specific blocks). 
+**Pipeline Optimization:** Developed a robust training loop including validation monitoring, loss visualization, and dynamic hyperparameter tuning (learning rate, batch size).
+**Dataset:** Processed the "Vegetable Image Dataset" (15 classes, 256x256 resolution) with normalization and augmentation techniques.
 ## 📊 Results & Kaggle Performance
 Comparative analysis was conducted to evaluate accuracy and training efficiency.
 

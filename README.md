@@ -14,9 +14,9 @@ Comparative analysis was conducted to evaluate accuracy and training efficiency.
 
 | Model Architecture | Accuracy | Kaggle Score | Key Observation |
 |--------------------|----------|--------------|-----------------|
-| **Custom CNN** | %XX      | **0.XXXX** | Baseline performance with lower resource usage. |
-| **ResNet-18** | %XX      | **0.XXXX** | Best accuracy achieved with full fine-tuning. |
-| **MobileNetV2** | %XX      | **0.XXXX** | Optimal balance between speed and accuracy. |
+| **Custom CNN** | %92.80      | **0.924** | Baseline performance with lower resource usage. |
+| **ResNet-18** | %100.00      | **0.997** | Best accuracy achieved with full fine-tuning. |
+| **MobileNetV2** | %99.00      | **0.980** | Optimal balance between speed and accuracy. |
 
 ## 🛠 Tech Stack
 * **Language:** Python
